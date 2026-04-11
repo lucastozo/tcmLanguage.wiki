@@ -23,7 +23,7 @@ As instruções que são entendidas por essa máquina sempre tem um **tamanho fi
 
 Os 2 bits **mais significativos** do `Opcode` são usados para definir se os `Operandos` são componentes como registradores, ram, etc. Ou se são números literais. Quando o MSB é 1, o `Operando 1` é tratado como número literal, e quando o bit à direita do MSB é 1, o `Operando 2` é tratado como número literal. Se forem 0 eles são tratados como áreas de armazenamento (como registradores, por exemplo).
 
-Portanto, você **poderia** escrever seu programa usando os bytes corretos diretamente, por exemplo, para realizar uma soma de $R_0$ com $R_1$ e armazenar em $R_2$, você poderia escrever diretamente: `0 0 1 2`. Note que `0` é o código para adição, como os dois bits superiores são 0, então ele trata os operandos como não-literais. O último operando (ou destino), é sempre tratado como "variável", obviamente.
+Portanto, você **poderia** escrever seu programa usando os bytes corretos diretamente, por exemplo, para realizar uma soma do registrador 0 com registrador 1 e armazenar em registrador 2, você poderia escrever diretamente: `0 0 1 2`. Note que `0` é o código para adição, como os dois bits superiores são 0, então ele trata os operandos como não-literais. O último operando (ou destino), é sempre tratado como "variável", obviamente.
 
 Evidentemente **não é aconselhável escrever programas desta forma**, portanto não vou me aprofundar nos códigos para cada operação e os códigos de cada componente, pois esta não é uma boa forma de escrever programas.
 
