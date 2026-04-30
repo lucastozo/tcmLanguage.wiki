@@ -37,7 +37,7 @@ Os seguintes caracteres de escape podem ser utilizados ao imprimir strings:
 Também é possível imprimir valores enviando-os a `OUTPUT`. Toda instrução com quarto operando `OUTPUT` irá imprimir o valor do resultado da ULA. Por isso, você pode encurtar algumas coisas como:
 
 ```
-ADD REG0 1 REG0 ; REG0 = REG0^2
+ADD REG0 1 REG0
 PRINT REG0
 ```
 
